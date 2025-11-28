@@ -8,8 +8,9 @@ class MyWidget(QWidget):
     def __init__(self):
         super().__init__()
         uic.loadUi('design.ui', self)
+        db = ''
     def enter_button(self):
-        pass
+
 
 
 if __name__ == '__main__':
